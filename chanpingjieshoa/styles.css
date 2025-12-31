@@ -1,0 +1,23 @@
+/* 新增图片样式 */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* 产品图片悬停效果 */
+.project img {
+    transition: transform 0.3s ease;
+}
+
+.project:hover img {
+    transform: scale(1.05);
+}
+
+/* 表单下拉菜单样式 */
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
